@@ -40,3 +40,5 @@ _archivo/
 .quarto/
 30_procesamiento/90_simulacion_compuesto.R
 30_procesamiento/90_simulacion_elo.R
+50_documentacion/activa/POLITICA_PROYECTO.md
+50_documentacion/activa/SETTINGS_Y_PROMPTS_OPERACIONALES.md
